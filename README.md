@@ -91,7 +91,7 @@
 platform-tools\   adb 37.0.3（adb.exe + 2 dll + NOTICE.txt）
 apk\              桌面 APK 2.7（minSdk 23）+ 上游 MIT 许可
 scripts\          purge-ads-xiaomi / purge-ads-sharp / install-launcher / restore-xiaomi / restore-sharp
-screenshots\      改造前后对比图，桌面右上角网络名已打码
+screenshots\      改造前后对比图
 ```
 
 ## License
